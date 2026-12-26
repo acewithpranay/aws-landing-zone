@@ -1,1 +1,1 @@
-# terraform-enterprise-landing-zone
+# aws-landing-zone
